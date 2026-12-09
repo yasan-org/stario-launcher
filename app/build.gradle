@@ -18,7 +18,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = 'com.stario.launcher'
+        applicationId = 'glass.yasan.stario.launcher'
         minSdk = 29
         targetSdk = 36
         versionCode = 97

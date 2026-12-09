@@ -10,7 +10,12 @@ def hasSigningConfig = ['keystorePath', 'keystorePassword', 'keyAlias', 'keyPass
 
 android {
     namespace = 'com.stario.launcher'
-    compileSdk = 37
+    compileSdk {
+        def (major, minor) = providers.gradleProperty('stario.compileSdk').get().tokenize('.')*.toInteger()
+        version = release(major) {
+            minorApiLevel = minor
+        }
+    }
 
     defaultConfig {
         applicationId = 'com.stario.launcher'

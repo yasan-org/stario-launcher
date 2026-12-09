@@ -5,7 +5,12 @@ plugins {
 
 android {
     namespace = 'com.stario.launcher.hidden'
-    compileSdk = 37
+    compileSdk {
+        def (major, minor) = providers.gradleProperty('stario.compileSdk').get().tokenize('.')*.toInteger()
+        version = release(major) {
+            minorApiLevel = minor
+        }
+    }
     enableKotlin = false
 
     defaultConfig {

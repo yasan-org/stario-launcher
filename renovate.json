@@ -10,6 +10,22 @@
     "com.github.ChickenHook:RestrictionBypass"
   ],
   "mode": "full",
+  "packageRules": [
+    {
+      "description": "Look up Maven Central artifacts through Google's mirror, keeping the project's other repositories",
+      "matchManagers": [
+        "gradle"
+      ],
+      "matchDatasources": [
+        "maven"
+      ],
+      "registryUrls": [
+        "https://maven-central.storage-download.googleapis.com/maven2/",
+        "https://dl.google.com/android/maven2/",
+        "https://jitpack.io/"
+      ]
+    }
+  ],
   "customDatasources": {
     "android-platforms": {
       "description": "Reads the Android API levels from Google's Android SDK repository manifest",

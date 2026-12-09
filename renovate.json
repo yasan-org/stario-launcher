@@ -72,10 +72,10 @@
       "customType": "regex",
       "description": "Track the Android target SDK of the app",
       "managerFilePatterns": [
-        "/(^|/)build\\.gradle$/"
+        "/^gradle\\.properties$/"
       ],
       "matchStrings": [
-        "\\btargetSdk = (?<currentValue>\\d+)"
+        "stario\\.targetSdk=(?<currentValue>\\d+)"
       ],
       "depNameTemplate": "android-target-sdk",
       "datasourceTemplate": "custom.android-platforms",

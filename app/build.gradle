@@ -19,8 +19,8 @@ android {
 
     defaultConfig {
         applicationId = 'glass.yasan.stario.launcher'
-        minSdk = 29
-        targetSdk = 36
+        minSdk = providers.gradleProperty('stario.minSdk').get().toInteger()
+        targetSdk = providers.gradleProperty('stario.targetSdk').get().toInteger()
         versionCode = 97
         versionName = '2.16'
     }

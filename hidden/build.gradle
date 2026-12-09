@@ -14,7 +14,7 @@ android {
     enableKotlin = false
 
     defaultConfig {
-        minSdk = 29
+        minSdk = providers.gradleProperty('stario.minSdk').get().toInteger()
     }
 
     compileOptions {
